@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recommendations</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .recommendations {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: white;
+      width: 260px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    input, textarea {
+      width: 250px;
+      padding: 8px;
+      margin: 5px;
+    }
+
+    button {
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Recommendations</h2>
+
+  <!-- Existing recommendations -->
+  <div class="recommendations" id="recList">
+    <div class="card">
+      <p>"Hard-working and committed learner."</p>
+      <h4>Rahul Mehta</h4>
+      <span>Software Engineer</span>
+    </div>
+  </div>
+
+  <!-- Add recommendation form -->
+  <h3>Add Recommendation</h3>
+  <input type="text" id="name" placeholder="Name"><br>
+  <input type="text" id="role" placeholder="Role"><br>
+  <textarea id="message" placeholder="Recommendation"></textarea><br>
+  <button onclick="addRecommendation()">Submit</button>
+</div>
+
+<script>
+  function addRecommendation() {
+    const name = document.getElementById("name").value;
+    const role = document.getElementById("role").value;
+    const message = document.getElementById("message").value;
+
+    if (name === "" || role === "" || message === "") {
+      alert("Please fill all fields");
+      return;
+    }
+
+    const card = document.createElement("div");
+    card.className = "card";
+
+    card.innerHTML = `
+      <p>"${message}"</p>
+      <h4>${name}</h4>
+      <span>${role}</span>
+    `;
+
+    document.getElementById("recList").appendChild(card);
+
+    // Confirmation popup
+    alert("Thank you! Your recommendation has been submitted successfully.");
+
+    // Clear form
+    document.getElementById("name").value = "";
+    document.getElementById("role").value = "";
+    document.getElementById("message").value = "";
+  }
+</script>
+
+</body>
+</html>

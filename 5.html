@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+    }
+
+    .projects-section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .projects-section h2 {
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .projects-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .project-card {
+      background: white;
+      width: 280px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: left;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+      color: #007bff;
+    }
+
+    .project-card p {
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .project-card span {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #444;
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="projects-section">
+    <h2>Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <h3>Student Attendance System</h3>
+        <p>
+          A web-based system that allows teachers to mark, store,
+          and analyze student attendance digitally.
+        </p>
+        <span>Technologies: HTML, CSS, JavaScript</span>
+      </div>
+
+      <div class="project-card">
+        <h3>Online Quiz Application</h3>
+        <p>
+          An interactive quiz platform with timer-based questions,
+          instant score evaluation, and user-friendly interface.
+        </p>
+        <span>Technologies: HTML, CSS, JavaScript</span>
+      </div>
+
+      <div class="project-card">
+        <h3>Personal Expense Tracker</h3>
+        <p>
+          A simple application to track daily expenses, categorize
+          spending, and visualize monthly expense summaries.
+        </p>
+        <span>Technologies: HTML, CSS, JavaScript</span>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
